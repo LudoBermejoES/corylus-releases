@@ -1,0 +1,9 @@
+{
+  "artifact": "Corylus.app.tar.gz",
+  "sha256": "4907fb0a066fb358cbc076612e3d0db3e4273509ffb44e0d1ae0ce5f60abd2ec",
+  "features": [
+    "cloud-sync-rclone",
+    "assistant-ollama",
+    "agent-access"
+  ]
+}
