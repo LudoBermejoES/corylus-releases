@@ -1,0 +1,8 @@
+{
+  "artifact": "Corylus_3.0.0-exp.2_x64-setup.exe",
+  "sha256": "0a11e599c23066058653e23b7a8f1e36a88a80ed4c0f38198552c33c05b36266",
+  "features": [
+    "video",
+    "packaged"
+  ]
+}
