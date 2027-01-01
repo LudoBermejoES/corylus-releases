@@ -1,0 +1,9 @@
+{
+  "artifact": "Corylus_2.0.0-beta.4_x64-setup.exe",
+  "sha256": "a6aac72fbdb2e2c849d8884fe0dc4cbe25c646690db79127d49d1104deb9e4c8",
+  "features": [
+    "cloud-sync-rclone",
+    "assistant-ollama",
+    "agent-access"
+  ]
+}
