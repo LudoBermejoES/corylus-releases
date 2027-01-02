@@ -1,0 +1,8 @@
+{
+  "artifact": "Corylus.app.tar.gz",
+  "sha256": "f4881f04cad413ad2b1cc9f5bd31693cd0e7ee8e6a9176bab9955bf7cf588b5d",
+  "features": [
+    "video",
+    "packaged"
+  ]
+}
